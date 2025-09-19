@@ -1,0 +1,83 @@
+.transactions {
+  margin-top: 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.transactions-header h3 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.transactions-header .tabs {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.transactions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.transaction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tx-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.tx-info {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.tx-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tx-date {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.tx-details {
+  text-align: right;
+}
+
+.tx-amount {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.tx-time {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.transaction.income .tx-amount {
+  color: #4caf50; /* Verde */
+}
+
+.transaction.expense .tx-amount {
+  color: #f44336; /* Rojo */
+}
